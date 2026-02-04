@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+    outline: none;
+
+}
+
+
+
+body {
+    background-color: black;
+}
+
+
+.img-1 {
+    width: 300px;
+    display: block;
+    margin: 20px auto;
+}
+
+
+
+main {
+    width: 400px;
+    border-radius: 20px;
+    background: #F4F4F4;
+    margin: 0 auto 40px;
+    padding: 44px 24px 23px;
+}
+
+label {
+    color: #777777;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+select, input {
+    background: #FFFFFF;
+    border: 1px solid #BBBBBB;
+    border-radius: 4px;
+    height: 48px;
+    width: 100%;
+    margin-bottom: 24px;
+    appearance: none;
+    padding-left: 18px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #555555;
+    cursor: pointer;
+}
+
+.convert-button {
+    width: 100%;
+    background: black;
+    font-weight: 550;
+    border-radius: 5px;
+    border: none;
+    height: 48px;
+    color: #FFFFFF;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.convert-button:hover {
+    opacity: 0.8;
+}
+
+.convert-button:active {
+    opacity: 0.6;
+}
+
+section {
+    border: 1px solid #772fd3;
+    border-radius: 20px;
+    margin-top: 36px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.arrow {
+    margin: 15px 0;
+
+}
+
+.div-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.p-1 {
+    color: #777777;
+    font-size: 14px;
+
+}
+
+.p-2, .p-convert-1 {
+    color: black;
+    font-weight: 700;
+    font-size: 20px;
+
+}
+
+@media (max-width: 480px) {
+    /* Tudo aqui dentro só acontece se a tela for menor que 480px (Celulares) */
+
+    main {
+        width: 90%; /* Em vez de 400px, ocupa 90% da tela do celular */
+        padding: 20px; /* Diminuímos um pouco o padding interno */
+    }
+
+    .img-1 {
+        width: 200px; /* Diminuímos a logo para não ocupar tanto espaço */
+        margin: 10px auto;
+    }
+
+    .p-2, .p-convert-1 {
+        font-size: 18px; /* Fonte um pouco menor para não quebrar linha */
+    }
+    
+    label {
+        font-size: 12px;
+    }
+}
